@@ -56,13 +56,40 @@ Spin configurations below, near and above the theoretical critical temperature.
 
 Python, NumPy, SciPy, Pandas, Matplotlib and tqdm.
 
+## Installation and Reproducibility
+
+Install the required Python dependencies:
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+The original and reconstructed simulation datasets are
+provided in the data directory.
+
+To reproduce the critical exponent calculations:
+
+```bash
+python3 Analysis/magnetization_critical_exponent.py
+python3 Analysis/susceptibility_critical_exponent.py
+```
+
+To reproduce the Binder cumulant analysis:
+
+```bash
+python3 Analysis/binder_cumulant_vs_temperature.py
+```
+
+Independent Monte Carlo simulations may produce slightly
+different numerical results due to stochastic sampling.
+
 ## Contributions and Attribution
 
 Project contributions include simulation configuration, statistical analysis, critical exponent estimation, data visualization and interpretation of numerical results.
 
 The underlying Wolff simulation engine was supplied as part of the university coursework and is not claimed as original work.
 
-## Limitations and Reproducibility
+## Scientific Limitations
 
 The analysis is subject to finite-size effects, sampling limitations and statistical uncertainty.
 
