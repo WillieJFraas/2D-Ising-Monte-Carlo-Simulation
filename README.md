@@ -1,2 +1,2 @@
 # 2D-Ising-Monte-Carlo-Simulation
-Computational investigation of phase transitions in the two-dimensional Ising model using Monte Carlo methods, Metropolis sampling, finite-size scaling, statistical regression and Python-based data analysis.
+Computational investigation of the 2D Ising model using Wolff cluster Monte Carlo sampling, finite-size scaling, critical exponent estimation, statistical regression and Python-based data analysis.
